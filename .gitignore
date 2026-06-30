@@ -1,0 +1,5 @@
+# Environment variables (contains credentials)
+server/.env
+
+# Local logs
+*.log

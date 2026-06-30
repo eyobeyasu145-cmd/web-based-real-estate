@@ -1,0 +1,12 @@
+POST http://localhost:5000/api/properties
+Content-Type: application/json
+
+{
+  "owner_id": 1,
+  "title": "Modern Kazanchis Office Space",
+  "description": "Commercial space ready for leasing.",
+  "property_type": "Office",
+  "location": "Kazanchis",
+  "city": "Addis Ababa",
+  "price": 55000.00
+}

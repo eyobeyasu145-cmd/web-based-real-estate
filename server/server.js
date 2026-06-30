@@ -7,6 +7,10 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
+// Routes
+const propertiesRouter = require('./routes/properties');
+app.use('/api/properties', propertiesRouter);
+
 // Basic Test Route
 app.get('/', (req, res) => {
     res.send("Vita Real Estate Backend is active.");
